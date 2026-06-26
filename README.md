@@ -18,6 +18,9 @@ KeyLocker는 Homebrew Cask를 통해 간편하게 설치하고 업데이트할 �
 ### 1단계: 저장소 추가 (Tap)
 ```bash
 brew tap box-kr/homebrew-key_locker
+
+# 저장소 신뢰 등록 
+brew trust box-kr/key_locker
 ```
 
 ### 2단계: 앱 설치
